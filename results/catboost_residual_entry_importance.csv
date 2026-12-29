@@ -1,0 +1,13 @@
+﻿feature,importance
+station_code,39.36928370702278
+historical_mean,26.609325498509502
+recent_year_mean,14.964399310118578
+month,7.8719328548853245
+holiday_length,6.1102477211140425
+is_day_off,1.827399174748994
+weekday,1.3030347274702578
+is_weekend,1.0546040465936757
+day,0.581037181744882
+is_before_holiday,0.3087357777919528
+is_makeup_workday,0.0
+is_after_holiday,0.0
